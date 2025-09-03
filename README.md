@@ -1,4 +1,4 @@
-# Accelerated Anomaly Detection in Computer Networks\
+# Accelerated Anomaly Detection in Computer Networks
 
 This project implements a high-performance anomaly detection system for network traffic using a hybrid machine learning model. It leverages Intel's oneAPI libraries to significantly accelerate model training performance on standard hardware.
 The system processes .pcap files captured from Wireshark to identify unusual patterns indicative of network failures or security threats.
